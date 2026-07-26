@@ -1,0 +1,10 @@
+*.xlsx
+*.xls
+*.csv
+*.env
+*.key
+*.pem
+*.pfx
+*.log
+__pycache__/
+*.pyc

@@ -1,0 +1,158 @@
+PROJECT INDELA — PI-WEB-01 PUBLIC DEPLOYMENT MANIFEST
+Package: GITHUB-PAGES
+Status: PREPARED ONLY — NOT PUBLISHED
+
+PUBLIC FILES:
+- .nojekyll
+- assets/site.js
+- assets/styles.css
+- documents/02_PI-001_Constitution_and_Foundational_Standard - Kobus.docx
+- documents/PI-001G - Project Indlela Traceability and Document-Control Model v0.1.docx
+- documents/PI-002 - Project Indlela Governance Recognition and Assurance Standard v0.2.docx
+- documents/PI-003 - Project Indlela Participant and Operating Standard v0.2.docx
+- documents/PI-004 - Project Indlela Information Technology and Traceability Standard v0.1.docx
+- documents/PI-005 - Project Indlela Pilot Evaluation and Government Interface Standard v0.2.docx
+- documents/PI-OPS-001 - Project Indlela Core Operating Manual v0.2.docx
+- documents/PI-OPS-002 - Project Indlela Club Operations Manual v0.2.docx
+- documents/PI-OPS-003 - Project Indlela Cultivator Operations Manual v0.2.docx
+- documents/PI-OPS-004 - Project Indlela Hub and Processor Operations Manual v0.2.docx
+- documents/PI-OPS-005 - Project Indlela Data Compliance and Assurance Manual v0.2.docx
+- documents/PI-OPS-006 - Project Indlela Community Legacy and IKS Participation Manual v0.2.docx
+- documents/PI-TMP-CON-001 - Project Indlela Model Participant Club Constitution v0.2.docx
+- index.html
+- PUBLIC-DEPLOYMENT-MANIFEST.txt
+- README.md
+
+CONTROLLED DOCUMENT REVIEW:
+Document ID: PI-001
+Title: Project Indlela Constitution and Foundational Standard
+Version: 0.1
+Status: WORKING APPROVED — source draft pending formal adoption
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-001G
+Title: Project Indlela Traceability and Document-Control Model
+Version: 0.1
+Status: WORKING APPROVED
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-002
+Title: Project Indlela Governance Recognition and Assurance Standard
+Version: 0.2
+Status: WORKING DRAFT — BASED ON WORKING APPROVED PI-001 ARCHITECTURE
+Public Review Result: APPROVED
+Included: YES
+
+Document ID: PI-003
+Title: Project Indlela Participant and Operating Standard
+Version: 0.2
+Status: WORKING DRAFT — BASED ON WORKING APPROVED PI-001 ARCHITECTURE, PI-002 AND CONTROLLED OPERATING MANUALS
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-004
+Title: Project Indlela Information, Technology and Traceability Standard
+Version: 0.1
+Status: WORKING DRAFT — BASED ON WORKING APPROVED PI-001 ARCHITECTURE, PI-002, PI-003 AND CONTROLLED OPERATING MANUALS
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-005
+Title: Project Indlela Pilot, Evaluation and Government Interface Standard
+Version: 0.2
+Status: WORKING DRAFT — BASED ON WORKING APPROVED PROJECT INDELA ARCHITECTURE AND IMPLEMENTATION STANDARDS
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-OPS-001
+Title: Project Indlela Core Operating Manual
+Version: 0.2
+Status: WORKING DRAFT — CONSOLIDATED FROM APPROVED V1.0 SOP BASELINE AND CURRENT PROJECT INDELA ARCHITECTURE
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-OPS-002
+Title: Project Indlela Club Operations Manual
+Version: 0.2
+Status: WORKING DRAFT — CONSOLIDATED FROM APPROVED V1.0 SOP BASELINE AND CURRENT PROJECT INDELA ARCHITECTURE
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-OPS-003
+Title: Project Indlela Cultivator Operations Manual
+Version: 0.2
+Status: WORKING DRAFT — CONSOLIDATED FROM APPROVED V1.0 SOP BASELINE AND CURRENT PROJECT INDELA ARCHITECTURE
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-OPS-004
+Title: Project Indlela Hub and Processor Operations Manual
+Version: 0.2
+Status: WORKING DRAFT — CONSOLIDATED FROM APPROVED V1.0 SOP BASELINE AND CURRENT PROJECT INDELA ARCHITECTURE
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-OPS-005
+Title: Project Indlela Data Compliance and Assurance Manual
+Version: 0.2
+Status: WORKING DRAFT — CONSOLIDATED FROM APPROVED V1.0 SOP BASELINE AND CURRENT PROJECT INDELA ARCHITECTURE
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-OPS-006
+Title: Project Indlela Community Legacy and IKS Participation Manual
+Version: 0.2
+Status: WORKING DRAFT — CONSOLIDATED FROM APPROVED V1.0 SOP BASELINE AND CURRENT PROJECT INDELA ARCHITECTURE
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-TMP-CON-001
+Title: Project Indlela Model Participant Club Constitution
+Version: 0.2
+Status: WORKING MODEL — PARTICIPANT-SPECIFIC ADOPTION REQUIRED
+Public Review Result: PUBLIC REVIEW PASSED — no member PII, contact details, internal paths, workbooks, private evidence or participant-specific confidential material detected.
+Included: YES
+
+Document ID: PI-001A
+Title: Project Indlela Requirements Register
+Version: 0.2
+Status: WORKING APPROVED
+Public Review Result: NOT INCLUDED — technical/back-end architecture register; controlled request/internal governance use.
+Included: NO
+
+Document ID: PI-001B
+Title: Project Indlela Capability Model
+Version: 0.2
+Status: WORKING APPROVED
+Public Review Result: NOT INCLUDED — technical/back-end architecture register; controlled request/internal governance use.
+Included: NO
+
+Document ID: PI-001C
+Title: Project Indlela Governance and Accountability Model
+Version: 0.2
+Status: WORKING APPROVED
+Public Review Result: NOT INCLUDED — technical/back-end architecture register; controlled request/internal governance use.
+Included: NO
+
+Document ID: PI-001D
+Title: Project Indlela Information and Data Architecture
+Version: 0.2
+Status: WORKING APPROVED
+Public Review Result: NOT INCLUDED — technical/back-end architecture register; controlled request/internal governance use.
+Included: NO
+
+Document ID: PI-001E
+Title: Project Indlela Risk and Control Framework
+Version: 0.3
+Status: WORKING APPROVED
+Public Review Result: NOT INCLUDED — technical/back-end architecture register; controlled request/internal governance use.
+Included: NO
+
+Document ID: PI-001F
+Title: Project Indlela Assurance and Audit Model
+Version: 0.2
+Status: WORKING APPROVED
+Public Review Result: NOT INCLUDED — technical/back-end architecture register; controlled request/internal governance use.
+Included: NO
